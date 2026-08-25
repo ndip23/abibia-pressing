@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 350" width="100%" height="100%">
+  <rect width="600" height="350" fill="#0B1E36" rx="12" />
+  
+  <!-- Hanger & Shirt Icon -->
+  <g transform="translate(252, 45) scale(1.3)">
+    <!-- Hanger Hook -->
+    <path d="M 30,22 C 30,12 40,8 45,15 C 48,19 44,27 38,30" stroke="#00A8B5" stroke-width="3.5" stroke-linecap="round" fill="none" />
+    <!-- Shirt Outline -->
+    <path d="M 18,48 L 36,32 L 54,48 L 70,42 L 78,85 L 68,85 L 68,110 L 8,110 L 8,85 L -2,85 L 6,42 Z" stroke="#00A8B5" stroke-width="3.5" fill="none" stroke-linejoin="round" />
+    <!-- Collar & Details -->
+    <path d="M 24,38 L 36,54 L 48,38" stroke="#00A8B5" stroke-width="3.5" fill="none" />
+    <path d="M 36,54 L 36,110" stroke="#00A8B5" stroke-width="3.5" fill="none" />
+    <!-- Pocket -->
+    <path d="M 16,68 L 28,68 L 28,82 L 16,82 Z" stroke="#00A8B5" stroke-width="2.5" fill="none" />
+  </g>
+
+  <!-- Typography -->
+  <text x="50" y="165" fill="#FFFFFF" font-family="'Outfit', 'Montserrat', sans-serif" font-weight="700" font-size="44" letter-spacing="3">ABIBA</text>
+  <text x="350" y="165" fill="#FFFFFF" font-family="'Outfit', 'Montserrat', sans-serif" font-weight="700" font-size="44" letter-spacing="3">PRESSING</text>
+
+  <!-- Subtitle -->
+  <text x="300" y="225" text-anchor="middle" fill="#FFFFFF" font-family="'Outfit', 'Montserrat', sans-serif" font-weight="500" font-size="18" letter-spacing="5">PRESSING &amp; SOIN DU TEXTILE</text>
+
+  <!-- Cyan Line -->
+  <line x1="200" y1="245" x2="400" y2="245" stroke="#00A8B5" stroke-width="3" stroke-linecap="round" />
+
+  <!-- Slogan -->
+  <text x="300" y="285" text-anchor="middle" fill="#FFFFFF" font-family="'Outfit', 'Montserrat', sans-serif" font-weight="400" font-size="16" font-style="italic">« Vos vêtements méritent le meilleur soin. »</text>
+</svg>
